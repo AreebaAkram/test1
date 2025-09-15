@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="40dp"
+            android:src="@drawable/img_8"
+            android:contentDescription="NutriScan Logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create your Account"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:layout_marginTop="32dp" />
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Email"
+            android:background="#F0F0F0"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:inputType="textEmailAddress"
+            android:backgroundTint="#F0F0F0"
+            android:fontFamily="sans-serif" />
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Password"
+            android:background="#F0F0F0"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:inputType="textPassword"
+            android:backgroundTint="#F0F0F0"
+            android:fontFamily="sans-serif" />
+
+        <EditText
+            android:id="@+id/confirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Confirm Password"
+            android:background="#F0F0F0"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:inputType="textPassword"
+            android:backgroundTint="#F0F0F0"
+            android:fontFamily="sans-serif" />
+
+        <Button
+            android:id="@+id/signupButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Sign Up"
+            android:textColor="#ABB3BA"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/signup_button_shape" />
+    </LinearLayout>
+</ScrollView>

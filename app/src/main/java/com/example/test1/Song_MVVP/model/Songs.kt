@@ -6,9 +6,9 @@ import androidx.room.PrimaryKey
 
 @Entity(tableName = "song")
 data class Songs(
-    @ColumnInfo(name = "title") val title: String,
-    @ColumnInfo(name = "image") val image: String,
-    @ColumnInfo(name = "artist") val artist: String,
+    @ColumnInfo(name = "title") var title: String,
+    @ColumnInfo(name = "image") var image: String,
+    @ColumnInfo(name = "artist") var artist: String,
     @PrimaryKey(autoGenerate = true) val id: Int = 0
 )
 

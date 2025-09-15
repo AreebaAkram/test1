@@ -1,6 +1,5 @@
 package com.example.test1.Song_MVVP.ViewModel
 
-
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
@@ -8,7 +7,7 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import com.example.test1.DAO.SongDatabase
+import com.example.test1.DAO.LocalDatabase
 import com.example.test1.Song_MVVP.Repository.SongRepository
 import com.example.test1.Song_MVVP.model.Songs
 
@@ -17,7 +16,7 @@ class SongViewModel(application: Application) : AndroidViewModel(application) {
     val allSongs: LiveData<List<Songs>>
 
     init {
-        val songDao = SongDatabase.getDatabase(application).getSongDao()
+        val songDao = LocalDatabase.getDatabase(application).getSongDao()
         repository = SongRepository(songDao)
         allSongs = repository.allSongs
     }
@@ -42,5 +41,4 @@ class SongViewModel(application: Application) : AndroidViewModel(application) {
         }
         return songLiveData
     }
-
 }

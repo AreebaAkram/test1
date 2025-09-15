@@ -8,13 +8,12 @@ import com.example.test1.songs.model.Song
 import com.example.test1.databinding.SongRowDesignBinding
 import androidx.recyclerview.widget.DiffUtil
 
+
 class SongAdopter  : ListAdapter <Song, SongAdopter.SongViewHolder> (diffChecker) {
 
 
 
-    inner class SongViewHolder(var songRowDesignBinding: SongRowDesignBinding): RecyclerView.ViewHolder(songRowDesignBinding.root) {
-
-    }
+    inner class SongViewHolder(var songRowDesignBinding: SongRowDesignBinding): RecyclerView.ViewHolder(songRowDesignBinding.root)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): SongViewHolder {
         val songRowDesignBinding : SongRowDesignBinding  = SongRowDesignBinding.inflate(

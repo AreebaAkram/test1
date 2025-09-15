@@ -9,7 +9,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         app:layout_constraintTop_toTopOf= "parent"
-    app:layout_constraintBottom_toBottomOf="parent" />
+        app:layout_constraintBottom_toBottomOf="parent" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/idFAB"
@@ -18,5 +18,5 @@
         android:layout_margin="20dp"
         android:src="@drawable/img_3"
         app:layout_constraintBottom_toBottomOf= "parent"
-    app:layout_constraintEnd_toEndOf= "parent" />
+        app:layout_constraintEnd_toEndOf= "parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

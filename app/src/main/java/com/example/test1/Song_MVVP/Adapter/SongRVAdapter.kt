@@ -16,7 +16,6 @@ class SongRVAdapter(
     private val onDeleteClick: (Songs) -> Unit
 ) : RecyclerView.Adapter<SongRVAdapter.ViewHolder>() {
 
-
     inner class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val songTitle: TextView = itemView.findViewById(R.id.songTitle)
         val artistname: TextView = itemView.findViewById(R.id.songArtist)
@@ -35,7 +34,6 @@ class SongRVAdapter(
         val currentSong = songs[position]
         holder.songTitle.text = currentSong.title
         holder.artistname.text = currentSong.artist
-
 //        Glide.with(holder.itemView.context).load(currentSong.image).into(holder.songImage)
 
         Glide.with(holder.itemView.context)
